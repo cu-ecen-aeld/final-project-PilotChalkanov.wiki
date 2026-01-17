@@ -36,7 +36,7 @@ This project will demonstrate/practice the following course content:
 N/A
 
 ### Schedule Page
-[Project Scrum Board] (https://github.com/users/PilotChalkanov/projects/4/views/1)
+(Project Scrum Board) [https://github.com/users/PilotChalkanov/projects/4/views/1]
 
 
 
