@@ -1,0 +1,11 @@
+# ECEA5307 Final Project - I2C LCD1602 client device drivers
+
+## Group
+Nikolay Chalkanov
+
+## Project Resources:
+Project Scrum Page - [Project Board](https://github.com/users/PilotChalkanov/projects/4/views/2)
+
+
+
+
