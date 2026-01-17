@@ -4,7 +4,7 @@
 Nikolay Chalkanov
 
 ## Project Resources:
-Project Scrum Page - [Project Board](https://github.com/users/PilotChalkanov/projects/4/views/2)
+Project Schedule Page - [Project Board](https://github.com/users/PilotChalkanov/projects/4/views/2)
 
 Project Overview - []
 Project Videos
