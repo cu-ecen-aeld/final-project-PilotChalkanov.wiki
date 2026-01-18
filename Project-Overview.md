@@ -25,7 +25,7 @@ This project will demonstrate/practice the following course content:
 - userspace app development
 
 ### New Content Usage
-- specific hardware platform build
+- specific hardware platform build - RaspberryPI 4
 - i2c device drivers implementation
 
 ### Source Code and Project Structure
