@@ -29,11 +29,11 @@ This project will demonstrate/practice the following course content:
 - i2c device drivers implementation
 
 ### Source Code and Project Structure
-The source code will be split in few github repositories.
-The main [yocto build repository](https://github.com/cu-ecen-aeld/final-project-PilotChalkanov), which is the final-project clasroom repositories. It's main purpose will be to manage the yocto layers and builds, as well as automate the builds and Sd-card flashing.
-Repository which will contain the lcd client drivers - [i2c-ldc-drivers](https://github.com/PilotChalkanov/i2c-lcd-drivers).
-Source code for the client app, will be in third repo.
-
+The source code will be split into few github repositories:
+1. The main [yocto build repository](https://github.com/cu-ecen-aeld/final-project-PilotChalkanov), which is the final-project clasroom repository. It has 3 submodules - poky, meta-raspberrypi, meta-openembedded.
+It's main purpose will be to manage the yocto layers and builds, as well as automate the builds and sd-card flashing.
+2. Repository which will contain the lcd client drivers - [i2c-ldc-drivers](https://github.com/PilotChalkanov/i2c-lcd-drivers).
+3. Source code for the usaerspace app, will be in third repo.
 ### Group work
 N/A. will work on my own.
 
