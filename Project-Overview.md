@@ -34,8 +34,8 @@ The source code will be split into few github repositories:
 It's main purpose will be to manage the yocto layers and builds, as well as automate the builds and sd-card flashing.
 2. Repository which will contain the lcd client drivers - [i2c-ldc-drivers](https://github.com/PilotChalkanov/i2c-lcd-drivers).
 3. Source code for the usaerspace app, will be in third repo.
-### Group work
-N/A. will work on my own.
+### Project team members
+will work on my own. [PilotChalkanov](https://github.com/PilotChalkanov)
 
 ### Schedule Page
 [Project Scrum Board](https://github.com/users/PilotChalkanov/projects/4/views/1)
