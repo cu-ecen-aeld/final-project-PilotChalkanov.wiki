@@ -6,7 +6,8 @@ Nikolay Chalkanov
 ## Project Resources:
 Project Schedule Page - [Project Board](https://github.com/users/PilotChalkanov/projects/4/views/2)
 
-Project Overview - []
+Project Overview - [Final Project Overview](https://github.com/cu-ecen-aeld/final-project-PilotChalkanov/wiki/Project-Overview)
+
 Project Videos
 
 
