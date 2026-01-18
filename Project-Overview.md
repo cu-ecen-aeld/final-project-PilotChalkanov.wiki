@@ -1,25 +1,24 @@
 # ECEA 5307 Final Project - LCD1602 Linux Device Driver
 
-## Motivation
-The problem (lack of I2C LCD driver support)
-The solution (clean I2C client driver implementation)
-The impact (reduces development time and provides educational value)
 ## Overview
 This project develops a clean, reusable I2C client device driver for LCD displays that follows Linux kernel standards and integrates properly with the character device or framebuffer subsystems.
-### Architecture
+
+## Architecture
 
 <img width="1984" height="960" alt="Untitled-1" src="https://github.com/user-attachments/assets/c9d8d773-3cef-41ed-8ef3-64c0fe251076" />
 
-### Build Sys
+### Target Build System
 This project will use Yocto build sys, rel.4.0.0(kirkstone)
 
 ### Hardware Platform
-The project will use Raspberry Pi 4. In practice it might be more feasible to use an equivalent simpler board, like Raspberry Pi Zero, due to the minimal hardware requirements for such implementation.
+The project will use Raspberry Pi 4 Model Pi. In practice it might be more feasible to use an equivalent simpler board, like Raspberry Pi Zero, due to the minimal hardware requirements for such implementation.
+[raspberry-pi-4-model-b](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 
 ### Open Source Project Used
-Yocto, Linux Kernel
+[The Yocto Projec](https://www.yoctoproject.org/)
+[Linux Kernel](https://github.com/torvalds/linux)
 
-### Previous Content Course Content
+### Previous Discussed Course Content
 This project will demonstrate/practice the following course content:
 - use of yocto build sys
 - developing linux kernel device driver
@@ -29,11 +28,14 @@ This project will demonstrate/practice the following course content:
 - specific hardware platform build
 - i2c device drivers implementation
 
-### Project Structure
-[under dev]
+### Source Code and Project Structure
+The source code will be split in few github repositories.
+The main [yocto build repository](https://github.com/cu-ecen-aeld/final-project-PilotChalkanov), which is the final-project clasroom repositories. It's main purpose will be to manage the yocto layers and builds, as well as automate the builds and Sd-card flashing.
+Repository which will contain the lcd client drivers - [i2c-ldc-drivers](https://github.com/PilotChalkanov/i2c-lcd-drivers).
+Source code for the client app, will be in third repo.
 
 ### Group work
-N/A
+N/A. will work on my own.
 
 ### Schedule Page
 [Project Scrum Board](https://github.com/users/PilotChalkanov/projects/4/views/1)
