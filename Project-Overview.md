@@ -4,8 +4,7 @@
 This project develops a clean, reusable I2C client device driver for LCD displays that follows Linux kernel standards and integrates properly with the character device or framebuffer subsystems.
 
 ## Architecture
-
-<img width="1984" height="960" alt="Untitled-1" src="https://github.com/user-attachments/assets/c9d8d773-3cef-41ed-8ef3-64c0fe251076" />
+<img width="1024" height="1024" alt="Gemini_Generated_Image_b6wvsfb6wvsfb6wv" src="https://github.com/user-attachments/assets/e81d980e-5ac4-471c-ba42-91f25b0d46a2" />
 
 ### Target Build System
 This project will use Yocto build sys, rel.4.0.0(kirkstone)
