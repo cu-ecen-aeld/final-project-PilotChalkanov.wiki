@@ -17,7 +17,7 @@ The project will use Raspberry Pi 4 Model B. In practice it might be more feasib
 [The Yocto Projec](https://www.yoctoproject.org/)
 [Linux Kernel](https://github.com/torvalds/linux)
 
-### Previous Discussed Course Content
+### Previous Course Content
 This project will demonstrate/practice the following course content:
 - use of yocto build sys
 - developing linux kernel device driver
