@@ -27,6 +27,10 @@ This project will demonstrate/practice the following course content:
 - specific hardware platform build - RaspberryPI 4
 - i2c device drivers implementation
 
+### Further Dev(Out of scope)
+- Temp sensor on i2c bus, which will show the temp on demand
+- Voice recognition layer - will use Python
+
 ### Source Code and Project Structure
 The source code will be split into few github repositories:
 1. The main [yocto build repository](https://github.com/cu-ecen-aeld/final-project-PilotChalkanov), which is the final-project clasroom repository. It has 3 submodules - poky, meta-raspberrypi, meta-openembedded.
