@@ -10,8 +10,7 @@ This project develops a clean, reusable I2C client device driver for LCD display
 This project will use Yocto build sys, rel.4.0.0(kirkstone)
 
 ### Hardware Platform
-The project will use Raspberry Pi 4 Model B. In practice it might be more feasible to use an equivalent simpler board, like Raspberry Pi Zero, due to the minimal hardware requirements for such implementation.
-[raspberry-pi-4-model-b](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+The project will use [Raspberry Pi 4 Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/). In practice it might be more feasible to use an equivalent simpler board, like Raspberry Pi Zero, due to the minimal hardware requirements for such implementation.
 
 ### Open Source Project Used
 [The Yocto Project](https://www.yoctoproject.org/)
