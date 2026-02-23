@@ -20,8 +20,8 @@ The project will use [Raspberry Pi 4 Model B](https://www.raspberrypi.com/produc
 ### Previous Course Content
 This project will demonstrate/practice the following course content:
 - use of yocto build sys
-- developing linux kernel device driver
-- userspace app development
+- developing Linux kernel driver for I2C device
+- userspace app development in python, with corresponding python-layers and build scripts
 
 ### New Content Usage
 - specific hardware platform build - RaspberryPI 4
@@ -39,7 +39,7 @@ Its main purpose will be to manage the yocto layers and builds, as well as autom
 3. Temp sensor client drivers repo - [i2c-aht21-driver](https://github.com/PilotChalkanov/i2c-aht21-driver)
 4. Source code for the userspace app - [aesd-weather-app](https://github.com/PilotChalkanov/aesd-weather-app)
 ### Project team members
-will work on my own. [PilotChalkanov](https://github.com/PilotChalkanov)
+[PilotChalkanov](https://github.com/PilotChalkanov)
 
 ### Schedule Page
 [Project Scrum Board](https://github.com/users/PilotChalkanov/projects/4/views/1)
