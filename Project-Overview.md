@@ -3,8 +3,9 @@
 ## Overview
 This project develops a clean, reusable I2C client device driver for LCD displays that follows Linux kernel standards and integrates properly with the character device or framebuffer subsystems.
 
-## Architecture
-![new_i2c_diagram](https://github.com/user-attachments/assets/891829f4-a876-4dae-b20c-c74d1184ccf7)
+## Architecture Diagram
+![architecture_diagram](https://github.com/user-attachments/assets/632675c0-aa54-430d-9b58-67cb15c878ac)
+
 
 
 ### Target Build System
