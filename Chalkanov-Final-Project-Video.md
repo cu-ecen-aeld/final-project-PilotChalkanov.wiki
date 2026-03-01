@@ -1,7 +1,7 @@
 # Nikolay Chalkanov's Final Project Video
 
 ## Overview
-This page provide's an overview of Nikolay's contribution to the AESD Final Project 
+The idea of the project was to implement a real device driver. Initially I had planned to implement only an I2C LCD screen device driver, but this actually evolved into a whole weather station project, because I got hooked. Then I implemented another device driver, which was for a temperature and humidity sensor, and later on I decided to create a Python userspace app to orchestrate sensor data readings, practicing what we've learned in the OOAD specialization. So I chose an observer pattern for a Meteo station, which is suitable for this kind of implementation. The LCD screen is subscribed to the rest of the devices, also fetching weather data from the Open-Meteo API.
 
 ## Video Outline
 **See here:** [Final Project Video](https://www.youtube.com/watch?v=IofoOV4Zq-E)
